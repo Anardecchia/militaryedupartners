@@ -894,42 +894,38 @@
   <!-- BOTTOM ROW: LeadHoop + Event Timeline -->
   <div class="cols" style="grid-template-columns: 1fr 1fr;">
 
-    <!-- LeadHoop -->
+    <!-- Lead handling rules -->
     <div class="tech-card">
       <div class="tech-header">
         <div class="tech-icon" style="background: #F0EAF8;">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         </div>
-        <div class="tech-name">LeadHoop Distribution</div>
+        <div class="tech-name">Lead Handling Rules (enforced on our site)</div>
       </div>
       <div class="tech-body">
         <div class="tech-row">
-          <div class="tech-row-icon" style="background: #F0EAF8;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <span><strong>Lead Ingestion:</strong> Receives submitted form data via POST from landing page</span>
+          <div class="tech-row-icon" style="background: #F0EAF8;"><svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span><strong>Per-source routing.</strong> Each traffic source has its own route and its own LeadHoop credentials. A school can take leads from specific publishers only, or direct traffic only, and we enforce it at the site.</span>
         </div>
         <div class="tech-row">
-          <div class="tech-row-icon" style="background: #F0EAF8;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <span><strong>Validation:</strong> Deduplication, phone/email ping, TCPA timestamp verification</span>
+          <div class="tech-row-icon" style="background: #F0EAF8;"><svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span><strong>Nothing posts blank.</strong> Every lead carries a source and publisher ID, including direct traffic. You never receive an unattributed lead.</span>
         </div>
         <div class="tech-row">
-          <div class="tech-row-icon" style="background: #F0EAF8;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <span><strong>Routing:</strong> Matches lead to best-fit school(s) based on education level &amp; interest</span>
+          <div class="tech-row-icon" style="background: #F0EAF8;"><svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span><strong>No lead is lost on a failed post.</strong> Rejected or timed-out posts are logged with your system's response and reconciled, so the count you see matches what we sent.</span>
         </div>
         <div class="tech-row">
-          <div class="tech-row-icon" style="background: #F0EAF8;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <span><strong>Delivery:</strong> Real-time or batch POST to school CRM / enrollment team</span>
+          <div class="tech-row-icon" style="background: #F0EAF8;"><svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span><strong>Delivery windows respected.</strong> Leads post inside your delivery hours. After-hours leads are held and delivered when you're open, not dumped overnight.</span>
+        </div>
+        <div class="tech-row">
+          <div class="tech-row-icon" style="background: #F0EAF8;"><svg viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <span><strong>Validated before it reaches you.</strong> Deduplication, phone and email checks, and TCPA consent verified on our side before the post, not after.</span>
         </div>
         <div class="ping-badge">
           <div class="ping-dot"></div>
-          Real-time ping-post delivery
+          Built into the site, not left to the network
         </div>
       </div>
     </div>
